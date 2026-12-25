@@ -1,0 +1,3 @@
+/* 新文件名加载器：绕过浏览器旧缓存。 */
+document.write('<script src="https://cdn.jsdelivr.net/gh/karbinmartin-bit/innovation-pulse-demo@3ac6479dba1005303b600fd1f3044a968970f6a1/sqlite-bridge.js"><\/script>');
+document.write('<script src="sqlite-bridge-fix-v4.js"><\/script>');
